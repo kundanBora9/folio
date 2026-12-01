@@ -1,0 +1,25 @@
+{
+  "slug": "connektpro",
+  "name": "ConnektPro",
+  "url": "https://connektpro.in/",
+  "category": "business",
+  "kind": "Corporate travel and MICE",
+  "description": "Corporate tours, experiential team-building and MICE programs, plus medical tourism and retreats.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 6,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/connektpro/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

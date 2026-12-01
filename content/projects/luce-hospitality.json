@@ -1,0 +1,25 @@
+{
+  "slug": "luce-hospitality",
+  "name": "Luce Hospitality",
+  "url": "https://lucehospitality.com/",
+  "category": "hospitality",
+  "kind": "Hotel sales and marketing",
+  "description": "Hotel sales, marketing and revenue consulting agency for hotels, resorts and boutique properties.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 8,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/luce-hospitality/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

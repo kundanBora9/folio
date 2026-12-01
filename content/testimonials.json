@@ -1,0 +1,16 @@
+[
+  {
+    "quote": "[FILL IN] A real quote from a client, in their words, with their permission.",
+    "name": "[FILL IN] Client name",
+    "role": "[FILL IN] Role, company",
+    "project": "",
+    "placeholder": true
+  },
+  {
+    "quote": "[FILL IN] A second client quote. Placeholders like this are shown in development only and hidden on the live site.",
+    "name": "[FILL IN] Client name",
+    "role": "[FILL IN] Role, company",
+    "project": "",
+    "placeholder": true
+  }
+]

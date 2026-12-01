@@ -1,0 +1,25 @@
+{
+  "slug": "nivasa-india-journey",
+  "name": "Nivasa India Journey",
+  "url": "https://nivasaindiajourney.com/",
+  "category": "travel",
+  "kind": "Private tours",
+  "description": "Private Rajasthan, Golden Triangle and Taj Mahal sunrise tours with chauffeur-driven cars and licensed guides.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 15,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/nivasa-india-journey/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

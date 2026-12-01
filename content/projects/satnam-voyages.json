@@ -1,0 +1,25 @@
+{
+  "slug": "satnam-voyages",
+  "name": "Satnam Voyages",
+  "url": "https://www.satnamvoyages.com/",
+  "category": "travel",
+  "kind": "Private tours",
+  "description": "Private India tours by car and driver from Delhi: Golden Triangle, Rajasthan and same-day Taj Mahal trips.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 13,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/satnam-voyages/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

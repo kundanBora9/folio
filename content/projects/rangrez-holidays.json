@@ -1,0 +1,25 @@
+{
+  "slug": "rangrez-holidays",
+  "name": "Rangrez Holidays",
+  "url": "https://www.rangrezholidays.com/",
+  "category": "travel",
+  "kind": "Private tours and taxi",
+  "description": "Bespoke private tours across India plus a chauffeur-driven taxi fleet.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 14,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/rangrez-holidays/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

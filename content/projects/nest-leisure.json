@@ -1,0 +1,32 @@
+{
+  "slug": "nest-leisure",
+  "name": "Nest Leisure & Vacations",
+  "url": "https://nestleisure.com/",
+  "category": "hospitality",
+  "kind": "Corporate events, tours and flights",
+  "description": "Website for corporate events (MICE), domestic and international tour packages, Goa resorts and cruises, with a flight booking section: one-way, round-trip and multi-city search, cabin selection, airline filters and sign-in.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "REST APIs",
+    "OCR integration",
+    "Sessions and cookies",
+    "File uploads",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Bootstrap/Tailwind"
+  ],
+  "featured": true,
+  "order": 3,
+  "surfaces": [
+    "Public site",
+    "Flight booking",
+    "User sign-in"
+  ],
+  "thumbnail": "/images/nest-leisure/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "Developer: website and flight booking section",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

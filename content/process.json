@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Discovery",
+    "summary": "We talk through your business, your customers and what the site must do. I take notes and ask about the parts people forget, like who approves bookings.",
+    "outcome": "A written brief we both agree on"
+  },
+  {
+    "title": "Planning",
+    "summary": "I map every page, user role and flow, and design the database before any screen is drawn.",
+    "outcome": "Sitemap, user flows and data structure"
+  },
+  {
+    "title": "Design",
+    "summary": "Layouts and visual design for the public site and each panel, reviewed with you screen by screen.",
+    "outcome": "Approved designs"
+  },
+  {
+    "title": "Development",
+    "summary": "I build the public site, dashboards and admin together, sharing progress on a staging link as features land.",
+    "outcome": "A working staging site"
+  },
+  {
+    "title": "Testing",
+    "summary": "Forms, payments, roles and permissions, mobile layouts and speed are checked before anyone outside sees it.",
+    "outcome": "A tested release"
+  },
+  {
+    "title": "Launch",
+    "summary": "Hosting, domain, SSL, email and analytics are set up, and the site goes live with a short handover for your team.",
+    "outcome": "Your site, live"
+  },
+  {
+    "title": "Support",
+    "summary": "After launch I stay on for fixes, updates, backups and new features as the business grows.",
+    "outcome": "An ongoing maintenance plan"
+  }
+]

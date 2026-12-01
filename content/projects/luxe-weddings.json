@@ -1,0 +1,25 @@
+{
+  "slug": "luxe-weddings",
+  "name": "Luxe Weddings",
+  "url": "https://luxeweddings.in/",
+  "category": "weddings",
+  "kind": "Destination weddings",
+  "description": "Luxury destination wedding planner: planning, decor and execution across venues in India.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 5,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/luxe-weddings/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

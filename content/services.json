@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "custom-websites",
+    "title": "Custom websites",
+    "summary": "Websites for travel, hospitality and events businesses, built to order rather than from a theme.",
+    "includes": [
+      "Design matched to your brand",
+      "Destination, package or room pages your team can edit",
+      "Enquiry and booking forms that reach your inbox",
+      "SEO basics: metadata, sitemap, fast loading"
+    ]
+  },
+  {
+    "slug": "web-apps-dashboards",
+    "title": "Web apps and dashboards",
+    "summary": "Logged-in areas where your customers or agents do real work: apply, book, upload, pay and track.",
+    "includes": [
+      "Sign-up and login for customers or agents",
+      "Dashboards showing application, payment and document status",
+      "Multi-step forms with document upload",
+      "Email notifications at each step"
+    ]
+  },
+  {
+    "slug": "admin-staff-systems",
+    "title": "Admin and staff systems",
+    "summary": "The back office that runs the platform: owners manage everything, staff see only what their role needs.",
+    "includes": [
+      "Admin backend for content, orders, users and reports",
+      "Staff panels with role-based access",
+      "Task queues and status updates",
+      "Activity logs"
+    ]
+  },
+  {
+    "slug": "maintenance-support",
+    "title": "Maintenance and support",
+    "summary": "Keeping a live site healthy after launch, so problems are fixed before your customers notice them.",
+    "includes": [
+      "Updates, fixes and small changes",
+      "Backups and security checks",
+      "Hosting, domain and SSL care",
+      "Speed and SEO check-ups"
+    ]
+  }
+]

@@ -1,0 +1,497 @@
+@import "tailwindcss";
+
+/* Dark mode is driven by [data-theme] on <html>, not the OS setting,
+   so the toggle always wins. Default is dark (set in layout.tsx). */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ------------------------------------------------------------------
+   Tokens
+   The seven brand colours come from profile.site.colors (inline style on <html>):
+     --ink          background #050505  page background
+     --surface-base surface    #0B0714  cards and panels (violet-tinted black)
+     --brand-deep   secondary  #3B0A6B  royal amethyst: deep panels, gradients
+     --violet       violet     #6224A4  glows, large shapes, gradients, 1px borders
+     --lavender     lavender   #B388FF  the one accent word per headline, small labels, thin strokes
+     --accent-base  accent     #00E5FF  cyan: CTAs, links, active states, focus, progress, key numbers
+     --glow-blue    glowBlue   #1E90FF  electric blue rim light, low opacity inside glows only
+   Everything else is mixed from them, so changing a hex in profile.json re-themes the site.
+   Rules: amethyst and violet are never text on dark (too low contrast); lavender is
+   never long body text; plain cyan is never text on light (1.4:1).
+------------------------------------------------------------------- */
+:root {
+  --ink: #050505;
+  --surface-base: #0b0714;
+  --brand-deep: #3b0a6b;
+  --violet: #6224a4;
+  --lavender: #b388ff;
+  --accent-base: #00e5ff;
+  --glow-blue: #1e90ff;
+
+  /* light theme: off-white base, amethyst text, violet for gradients */
+  --bg: #f7f5fc;
+  --surface: #ffffff;
+  --surface-2: color-mix(in oklab, var(--brand-deep) 6%, #fff);
+  --line: color-mix(in oklab, var(--violet) 22%, transparent);
+  --text: color-mix(in oklab, var(--brand-deep) 78%, #000);
+  --heading: var(--brand-deep);
+  --muted: #5b4e70; /* 7:1 on the light background */
+  /* darker cyan for text and links: 5.2:1 on the light background (AA) */
+  --accent: #00727f;
+  --accent-fill: var(--accent-base);
+  --accent-fill-hover: color-mix(in oklab, var(--accent-base) 80%, #fff);
+  --accent-soft: color-mix(in oklab, var(--accent-base) 16%, transparent);
+  --on-accent: var(--ink);
+  --glow: color-mix(in oklab, var(--accent-base) 45%, transparent);
+  /* lavender is only 2.5:1 on off-white, so the accent word uses violet (8.4:1) */
+  --accent-word: var(--violet);
+  --grain-opacity: 0.035;
+  /* form errors: about 6:1 on the light background */
+  --danger: #b3204a;
+  /* fixed light text used on always-dark surfaces (preloader, transition overlay) */
+  --on-dark: #f5f5f7;
+  --on-dark-muted: #8f8a9e;
+
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 28px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-h: 72px;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: var(--ink);
+  --surface: var(--surface-base);
+  --surface-2: color-mix(in oklab, var(--brand-deep) 32%, var(--surface-base));
+  /* 1px borders in violet at ~25% opacity */
+  --line: color-mix(in oklab, var(--violet) 26%, transparent);
+  --text: #c9c6d3;
+  --heading: var(--on-dark);
+  --muted: var(--on-dark-muted);
+  --accent: var(--accent-base);
+  --accent-fill: var(--accent-base);
+  --accent-fill-hover: color-mix(in oklab, var(--accent-base) 70%, #fff);
+  --accent-soft: color-mix(in oklab, var(--accent-base) 14%, transparent);
+  --on-accent: var(--ink);
+  --glow: color-mix(in oklab, var(--accent-base) 40%, transparent);
+  --accent-word: var(--lavender); /* 7.6:1 on the dark background */
+  --grain-opacity: 0.06;
+  --danger: #ff8fa6;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-heading: var(--heading);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-fill: var(--accent-fill);
+  --color-accent-fill-hover: var(--accent-fill-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-glow: var(--glow);
+  --color-accent-word: var(--accent-word);
+  --color-on-dark: var(--on-dark);
+  --color-on-dark-muted: var(--on-dark-muted);
+  /* raw brand tokens */
+  --color-ink: var(--ink);
+  --color-surface-base: var(--surface-base);
+  --color-brand-deep: var(--brand-deep);
+  --color-violet: var(--violet);
+  --color-lavender: var(--lavender);
+  --color-cyan: var(--accent-base);
+  --color-glow-blue: var(--glow-blue);
+
+  /* Instrument Serif for headlines and key numbers, Inter for body,
+     Space Grotesk for small uppercase labels, nav and buttons. */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-label: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+
+  /* Type scale: the classic 12/14/16/18/21/24/36/48/60/72 progression,
+     with fluid display sizes on top for headlines. */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.3125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3rem;
+  --text-4xl: 3.75rem;
+  --text-5xl: 4.5rem;
+  /* the serif sets smaller than a grotesk at the same size, so display runs larger */
+  --text-display: clamp(3.5rem, 1.6rem + 8.4vw, 10.5rem);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --ease-out: var(--ease-out);
+}
+
+/* ------------------------------------------------------------------
+   Base
+------------------------------------------------------------------- */
+@layer base {
+  html {
+    background: var(--bg);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    /* Instrument Serif has one weight: never fake a bold version of it. */
+    font-synthesis-weight: none;
+    scrollbar-color: color-mix(in oklab, var(--violet) 70%, transparent) transparent;
+  }
+
+  body {
+    /* Decorative glows may extend past the viewport; clip (not hidden) keeps
+       sticky and pinned elements working while preventing sideways scroll. */
+    overflow-x: clip;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: var(--text-md);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
+  }
+
+  /* Very light film grain for depth: one static SVG noise tile, composited
+     once, with no per-frame cost. */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    pointer-events: none;
+    opacity: var(--grain-opacity);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--heading);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--violet);
+    color: var(--on-dark);
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: color-mix(in oklab, var(--violet) 70%, transparent);
+    border: 3px solid var(--bg);
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  /* One focus style everywhere: visible, on-brand, never removed. */
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Layout + type utilities
+------------------------------------------------------------------- */
+@utility wrap {
+  width: 100%;
+  max-width: 82rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+/* Comfortable reading measure (~65 characters) */
+@utility measure {
+  max-width: 38rem;
+}
+
+@utility display {
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: var(--heading);
+}
+
+@utility lede {
+  font-size: var(--text-lg);
+  line-height: 1.55;
+  color: var(--text);
+}
+
+/* Small uppercase label: Space Grotesk with generous tracking */
+@utility label {
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+/* Nav links and buttons: Space Grotesk, uppercase with letter-spacing */
+@utility ui-type {
+  font-family: var(--font-label);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* 1px violet border that shifts to an amethyst-to-cyan gradient on hover
+   (padding-box/border-box background trick, so rounded corners survive).
+   Hover applies to the element itself or to a parent with the `group` class. */
+@utility edge {
+  border: 1px solid var(--line);
+  transition: box-shadow 0.4s var(--ease-out);
+  &:hover,
+  :where(.group):hover & {
+    border-color: transparent;
+    background:
+      linear-gradient(var(--edge-fill, var(--surface)), var(--edge-fill, var(--surface))) padding-box,
+      linear-gradient(135deg, var(--violet), var(--brand-deep) 45%, var(--accent-base)) border-box;
+    box-shadow: 0 0 40px -18px var(--glow);
+  }
+}
+
+/* The one accent word in a headline: italic; lavender on dark, violet on light */
+.accent-word {
+  font-style: italic;
+  color: var(--accent-word);
+  padding-right: 0.04em;
+}
+
+/* Animated underline for text links */
+@utility link-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.35s var(--ease-out);
+  &:hover,
+  &:focus-visible {
+    background-size: 100% 1px;
+  }
+}
+
+@keyframes door-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+}
+
+/* ------------------------------------------------------------------
+   Reduced motion: calm, fully usable, nothing essential hidden.
+------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Motion (Phase 4)
+   `motion` is added to <html> by the inline head script only when JS runs
+   and reduced motion is off, so hidden "before" states never trap content
+   for no-JS users, crawlers or reduced-motion users. If animations haven't
+   started after 4s, the script removes `motion` again (safety net).
+------------------------------------------------------------------- */
+.motion [data-reveal]:not([data-reveal="intro"]),
+.motion [data-split],
+.motion [data-stagger]:not([data-stagger="intro"]) > * {
+  opacity: 0;
+}
+.motion [data-mask] {
+  clip-path: inset(100% 0 0 0);
+}
+.motion [data-draw="x"] {
+  transform: scaleX(0);
+}
+.motion [data-draw="y"] {
+  transform: scaleY(0);
+}
+
+/* Preloader: only shown on the first page of a session (see layout script).
+   The counter is a CSS-animated integer, so it counts before any JS loads. */
+@property --pre-n {
+  syntax: "<integer>";
+  initial-value: 0;
+  inherits: false;
+}
+.preloader {
+  display: none;
+}
+.is-preloading .preloader {
+  display: block;
+}
+.is-preloading body {
+  overflow: hidden;
+}
+.pre-half {
+  background:
+    radial-gradient(60% 45% at 100% 55%, color-mix(in oklab, var(--violet) 45%, transparent), transparent 70%),
+    radial-gradient(80% 60% at 100% 55%, color-mix(in oklab, var(--brand-deep) 70%, transparent), transparent 75%),
+    var(--ink);
+}
+.pre-half-right {
+  background:
+    radial-gradient(60% 45% at 0% 55%, color-mix(in oklab, var(--violet) 45%, transparent), transparent 70%),
+    radial-gradient(80% 60% at 0% 55%, color-mix(in oklab, var(--brand-deep) 70%, transparent), transparent 75%),
+    var(--ink);
+}
+/* .pre-seam is also used by the page-transition curtain (AnimationProvider),
+   where GSAP draws it instead of the mount animation below. */
+.pre-seam {
+  background: linear-gradient(transparent, var(--accent-base) 25%, var(--accent-base) 75%, transparent);
+  /* thin cyan line with a low-opacity electric blue rim light */
+  box-shadow:
+    0 0 12px color-mix(in oklab, var(--accent-base) 70%, transparent),
+    0 0 36px color-mix(in oklab, var(--glow-blue) 35%, transparent);
+}
+.preloader .pre-seam {
+  animation: pre-seam 0.9s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+.pre-name {
+  animation: pre-rise 0.9s var(--ease-out) both;
+}
+.pre-role {
+  animation: pre-fade 0.6s 0.3s var(--ease-out) both;
+}
+.pre-count {
+  font-size: clamp(4rem, 2rem + 9vw, 11rem);
+  counter-reset: pre var(--pre-n);
+  animation: pre-count 0.9s cubic-bezier(0.3, 0, 0.15, 1) forwards;
+}
+.pre-count::after {
+  content: counter(pre) "%";
+}
+@keyframes pre-count {
+  to {
+    --pre-n: 100;
+  }
+}
+@keyframes pre-seam {
+  from {
+    scale: 1 0;
+  }
+}
+@keyframes pre-rise {
+  from {
+    transform: translateY(18%);
+  }
+}
+@keyframes pre-fade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* Hero art: layered amethyst/violet shapes and thin cyan/blue rim strokes,
+   each drifting slowly on transform only. Paused while off-screen
+   (data-paused set by HeroArt) and static under reduced motion. */
+.hero-art [data-drift] {
+  animation: art-drift var(--drift-time, 22s) ease-in-out infinite alternate;
+  will-change: transform;
+}
+.hero-art[data-paused] [data-drift] {
+  animation-play-state: paused;
+}
+@keyframes art-drift {
+  0% {
+    transform: translate3d(var(--dx0, -3%), var(--dy0, 0%), 0) rotate(var(--r0, 0deg)) scale(1);
+  }
+  100% {
+    transform: translate3d(var(--dx1, 4%), var(--dy1, 3%), 0) rotate(var(--r1, 6deg)) scale(var(--s1, 1.06));
+  }
+}
+
+/* Smooth colour change when the theme is toggled (class added for ~0.5s) */
+.theme-anim,
+.theme-anim *,
+.theme-anim *::before,
+.theme-anim *::after {
+  transition:
+    background-color 0.45s var(--ease-out),
+    border-color 0.45s var(--ease-out),
+    color 0.45s var(--ease-out),
+    fill 0.45s var(--ease-out) !important;
+}
+
+/* Animated form notice and focus */
+@keyframes notice-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.notice-in {
+  animation: notice-in 0.45s var(--ease-out);
+}
+
+/* Form success: ring and tick draw in; error banner gives a short shake */
+.success-ring {
+  stroke-dasharray: 151;
+  stroke-dashoffset: 151;
+  animation: draw 0.6s var(--ease-out) 0.1s forwards;
+}
+.success-tick {
+  stroke-dasharray: 36;
+  stroke-dashoffset: 36;
+  animation: draw 0.4s var(--ease-out) 0.55s forwards;
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.shake {
+  animation:
+    notice-in 0.45s var(--ease-out),
+    shake 0.4s 0.1s;
+}
+@keyframes shake {
+  25% {
+    transform: translateX(-6px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+  75% {
+    transform: translateX(-3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .success-ring,
+  .success-tick {
+    stroke-dashoffset: 0;
+  }
+}

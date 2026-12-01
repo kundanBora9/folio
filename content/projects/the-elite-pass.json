@@ -1,0 +1,25 @@
+{
+  "slug": "the-elite-pass",
+  "name": "The Elite Pass",
+  "url": "https://www.theelitepass.com/",
+  "category": "business",
+  "kind": "Membership and lifestyle",
+  "description": "A curated collection of hotels, villas, safari lodges and sacred stays across India and beyond, with member-only prices.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 4,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/the-elite-pass/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

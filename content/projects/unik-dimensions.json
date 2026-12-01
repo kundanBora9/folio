@@ -1,0 +1,25 @@
+{
+  "slug": "unik-dimensions",
+  "name": "Unik Dimensions",
+  "url": "https://www.unikdimensions.com/",
+  "category": "business",
+  "kind": "3D visualisation studio",
+  "description": "3D architectural visualisation studio: exterior and interior rendering, walk-throughs and floor plans.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 9,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/unik-dimensions/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

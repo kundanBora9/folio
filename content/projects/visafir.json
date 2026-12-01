@@ -1,0 +1,33 @@
+{
+  "slug": "visafir",
+  "name": "Visafir",
+  "url": "https://visafir.com/",
+  "category": "travel",
+  "kind": "Visa platform",
+  "description": "PHP and MySQL visa platform with 15+ dynamic forms and country-based application workflows, covering visa data for 120+ countries. AI-assisted preparation is followed by a human review on every file.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "REST APIs",
+    "OCR integration",
+    "Sessions and cookies",
+    "File uploads",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Bootstrap/Tailwind"
+  ],
+  "featured": true,
+  "order": 1,
+  "surfaces": [
+    "Public site",
+    "User accounts",
+    "Agent portal",
+    "Application dashboard"
+  ],
+  "thumbnail": "/images/visafir/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "PHP/MySQL developer: dynamic forms, application workflows, dashboard",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

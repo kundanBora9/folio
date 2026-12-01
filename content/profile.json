@@ -1,0 +1,108 @@
+{
+  "name": "Kundan Bora",
+  "first_name": "Kundan",
+  "role": "Web Developer & Designer",
+  "subtitle": "Web Developer | PHP and MySQL",
+  "tagline": "I build booking, visa and travel platforms, not just websites.",
+  "location": "Kailash Colony, Delhi, India",
+  "experience_years": 2,
+  "projects_delivered": "10+",
+  "email": "borakundan40@gmail.com",
+  "phone": "+91 9760402549",
+  "whatsapp": "919760402549",
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/kundan-bora-2a482a24a/",
+    "github": "https://github.com/kundanBora9",
+    "instagram": ""
+  },
+  "cv_path": "/files/kundan-bora-cv.pdf",
+  "availability": "Open to new opportunities",
+  "site_previous": "https://kundanbora.infinityfree.io",
+  "employment": [
+    {
+      "company": "Hash9digital",
+      "company_url": "",
+      "title": "Web Developer & Designer",
+      "start": "2024-10",
+      "end": null,
+      "current": true,
+      "summary": "Building and maintaining database-driven web applications with Core PHP and MySQL for travel, visa and hospitality clients.",
+      "highlights": [
+        "Developed and maintained 10+ live web applications using Core PHP and MySQL.",
+        "Implemented CRUD operations, complex SQL queries and backend business logic.",
+        "Built authentication with PHP sessions and cookies, plus document upload functionality.",
+        "Integrated REST APIs and third-party services, including OCR and travel APIs.",
+        "Built admin dashboards, dynamic forms and email notifications.",
+        "Optimised MySQL queries and delivered responsive interfaces for mobile and desktop."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Graphic and Web Designing and Development",
+      "school": "Arena Animation, Noida",
+      "start": "2022-12",
+      "end": "2024-11"
+    },
+    {
+      "title": "Bachelor of Commerce",
+      "school": "Kumaun University",
+      "start": "2019-06",
+      "end": "2022-08"
+    }
+  ],
+  "skills": {
+    "Backend": [
+      "Core PHP",
+      "CRUD operations",
+      "REST API integration",
+      "Authentication",
+      "Sessions and cookies"
+    ],
+    "Database": [
+      "MySQL",
+      "SQL queries",
+      "Query optimisation",
+      "Database management"
+    ],
+    "Frontend": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "Tailwind CSS"
+    ],
+    "Web": [
+      "Responsive design",
+      "Dynamic form handling",
+      "File uploads",
+      "OCR integration",
+      "SEO"
+    ],
+    "AI tools": [
+      "Claude Code (AI-assisted development)"
+    ],
+    "Design": [
+      "UI/UX design",
+      "Wireframing",
+      "Adobe Photoshop",
+      "Adobe Illustrator"
+    ]
+  },
+  "site": {
+    "url": "",
+    "title": "Kundan Bora | Web Developer & Designer",
+    "description": "Web developer building PHP and MySQL websites, dashboards and booking platforms for travel, hospitality and visa businesses.",
+    "accent_color": "#00E5FF",
+    "colors": {
+      "background": "#050505",
+      "surface": "#0B0714",
+      "secondary": "#3B0A6B",
+      "violet": "#6224A4",
+      "lavender": "#B388FF",
+      "accent": "#00E5FF",
+      "glowBlue": "#1E90FF"
+    },
+    "ga4_id": ""
+  }
+}

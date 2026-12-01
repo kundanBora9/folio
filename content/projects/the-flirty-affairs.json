@@ -1,0 +1,25 @@
+{
+  "slug": "the-flirty-affairs",
+  "name": "The Flirty Affairs",
+  "url": "https://theflirtyaffairs.com/",
+  "category": "weddings",
+  "kind": "Couples' retreats",
+  "description": "Conscious connection platform running romance and intimacy retreats for couples.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 12,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/the-flirty-affairs/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

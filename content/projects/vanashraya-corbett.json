@@ -1,0 +1,25 @@
+{
+  "slug": "vanashraya-corbett",
+  "name": "Vanashraya Corbett",
+  "url": "https://vanashrayacorbett.com/",
+  "category": "hospitality",
+  "kind": "Resort",
+  "description": "Resort in Jim Corbett with jungle views, a swimming pool and indoor activities.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 10,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/vanashraya-corbett/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

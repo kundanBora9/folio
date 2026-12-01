@@ -1,0 +1,20 @@
+{
+  "categories": [
+    {
+      "id": "travel",
+      "label": "Travel & Tours"
+    },
+    {
+      "id": "hospitality",
+      "label": "Resorts & Hospitality"
+    },
+    {
+      "id": "weddings",
+      "label": "Weddings & Events"
+    },
+    {
+      "id": "business",
+      "label": "Business & Brand"
+    }
+  ]
+}

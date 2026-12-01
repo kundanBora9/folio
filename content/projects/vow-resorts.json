@@ -1,0 +1,25 @@
+{
+  "slug": "vow-resorts",
+  "name": "Vow Resorts",
+  "url": "https://www.vowresorts.com/",
+  "category": "hospitality",
+  "kind": "Resort",
+  "description": "Luxury resort in Jim Corbett with themed cottages and dining amid nature.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 11,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/vow-resorts/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

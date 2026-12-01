@@ -1,0 +1,32 @@
+{
+  "slug": "mvts-india",
+  "name": "MVTS India",
+  "url": "https://www.mvtsindia.com/",
+  "category": "travel",
+  "kind": "B2B visa platform",
+  "description": "B2B-only visa platform for travel agents: an agent dashboard tracking applications, payments and documents in real time, invoicing, and country-wise fee and checklist pages for 120+ countries.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "REST APIs",
+    "OCR integration",
+    "Sessions and cookies",
+    "File uploads",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Bootstrap/Tailwind"
+  ],
+  "featured": true,
+  "order": 2,
+  "surfaces": [
+    "Public site",
+    "Agent dashboard",
+    "Invoicing"
+  ],
+  "thumbnail": "/images/mvts-india/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "PHP/MySQL developer: agent dashboard, fee and checklist pages, invoicing",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}

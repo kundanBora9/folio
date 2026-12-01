@@ -1,0 +1,25 @@
+{
+  "slug": "ojaswi-resort",
+  "name": "Ojaswi Resort",
+  "url": "https://ojaswiresort.com/",
+  "category": "hospitality",
+  "kind": "Resort",
+  "description": "Luxury resort in Mukteshwar with Himalayan views, premium stays and fine dining.",
+  "tech": [
+    "Core PHP",
+    "MySQL",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "featured": false,
+  "order": 7,
+  "surfaces": [
+    "Public site"
+  ],
+  "thumbnail": "/images/ojaswi-resort/home.webp",
+  "built_at": "Hash9digital",
+  "my_role": "[FILL IN]",
+  "team_note": "",
+  "delivered_as": "employee at Hash9digital"
+}
